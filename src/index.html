@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ninjago: The World of the Ninja</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#home" class="logo">NINJAGO</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#characters">Characters</a></li>
+                <li><a href="#elements">Elements</a></li>
+                <li><a href="#story">Seasons & Story</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <main>
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">THE WORLD OF THE NINJA</p>
+
+                <h1>Master the Elements</h1>
+
+                <p>
+                    Explore the legendary ninja, their elemental powers,
+                    and the world of Ninjago.
+                </p>
+
+                <a href="#characters" class="hero-button">
+                    Explore the Characters
+                </a>
+            </div>
+        </section>
+
+        <!-- Characters / CRUD Section -->
+        <section id="characters" class="content-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">THE NINJA DATABASE</p>
+                <h2>Characters</h2>
+                <p>
+                    Explore the characters of Ninjago and their elemental
+                    abilities.
+                </p>
+            </div>
+
+            <!-- Add Character Form -->
+            <div class="character-form">
+
+                <h3>Add a Character</h3>
+
+                <form id="character-form">
+
+                    <div class="form-group">
+                        <label for="character-name">
+                            Character Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="character-name"
+                            name="character-name"
+                            placeholder="Enter character name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="elemental-power">
+                            Elemental Power
+                        </label>
+
+                        <input
+                            type="text"
+                            id="elemental-power"
+                            name="elemental-power"
+                            placeholder="Enter elemental power"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" id="add-character-button">
+                        Add Character
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- Character Search -->
+            <div class="character-search">
+                <label for="character-search">
+                    Search Characters
+                </label>
+
+                <input
+                    type="search"
+                    id="character-search"
+                    placeholder="Search by name or element..."
+                >
+            </div>
+
+            <!-- Character List -->
+            <div class="character-grid" id="character-list">
+
+                <!-- JavaScript will generate character cards here -->
+
+            </div>
+
+        </section>
+
+        <!-- Elements Section -->
+        <section id="elements" class="content-section alternate-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">ELEMENTAL MASTERY</p>
+                <h2>The Elements</h2>
+
+                <p>
+                    Discover the elemental powers that shape the world
+                    of Ninjago.
+                </p>
+            </div>
+
+            <div class="element-grid">
+
+                <div class="element-card">
+                    <h3>Fire</h3>
+                    <p>Power, strength, and determination.</p>
+                </div>
+
+                <div class="element-card">
+                    <h3>Ice</h3>
+                    <p>Precision, control, and calmness.</p>
+                </div>
+
+                <div class="element-card">
+                    <h3>Lightning</h3>
+                    <p>Speed, energy, and agility.</p>
+                </div>
+
+                <div class="element-card">
+                    <h3>Earth</h3>
+                    <p>Strength, stability, and endurance.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Seasons and Story Section -->
+        <section id="story" class="content-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">THE LEGEND CONTINUES</p>
+                <h2>Seasons & Story</h2>
+
+                <p>
+                    Follow the adventures, battles, and legendary
+                    stories of the Ninjago universe.
+                </p>
+            </div>
+
+            <div class="story-card">
+                <h3>The Journey of the Ninja</h3>
+
+                <p>
+                    From their early training to their greatest
+                    challenges, the ninja continue to protect
+                    Ninjago and discover the true meaning of
+                    teamwork.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>NINJAGO: THE WORLD OF THE NINJA</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
