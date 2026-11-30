@@ -20,6 +20,7 @@ The website includes a character database where users can add, view, edit, and d
 - **Seasons & Story:** Read about the adventures and history of the Ninjago universe.
 - **Responsive Design:** Layout adjusts for desktop and mobile screens.
 - **Custom Styling:** Dark background, gold accents, styled buttons, and interactive hover effects.
+- **Search Bar:** Use the Search Bar to find characters by Name or Element.
 
 ## Database Changes
 
@@ -48,8 +49,7 @@ The application now saves and retrieves both the character name and elemental po
 
 ## Known Issues
 
-- The character search field is displayed, but search filtering has not yet been implemented.
-- The local development database and deployed Netlify database are separate.
+- Feedback Area doesn't actually give me feedback yet, it's just a placeholder.
 
 ## Project Purpose
 
