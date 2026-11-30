@@ -7,16 +7,26 @@
 // "async" and "await" are needed whenever we talk to the server.
 // "await" just means: wait for the server to answer before moving on.
 
+// Stores all characters retrieved from the database
+let allCharacters = [];
 
+// READ: get all the items from the server and show them on the page
 // READ: get all the items from the server and show them on the page
 async function loadItems() {
   const response = await fetch("/api/get-items");
   const items = await response.json();
 
+  allCharacters = items;
+  displayCharacters(allCharacters);
+}
+
+
+// Display characters and filter them when needed
+function displayCharacters(characters) {
   const list = document.getElementById("character-list");
   list.innerHTML = "";
 
-  for (const item of items) {
+  for (const item of characters) {
     list.innerHTML += `
       <div class="character-card">
         <h3>${item.title}</h3>
@@ -90,6 +100,20 @@ async function deleteItem(id) {
 
 // Show the items as soon as the page opens
 loadItems();
+
+// SEARCH: filter characters by name or elemental power
+document.getElementById("character-search").addEventListener("input", function() {
+  const searchText = this.value.toLowerCase();
+
+  const filteredCharacters = allCharacters.filter(function(item) {
+    return (
+      item.title.toLowerCase().includes(searchText) ||
+      item.elementalpower.toLowerCase().includes(searchText)
+    );
+  });
+
+  displayCharacters(filteredCharacters);
+});
 
 document.getElementById("character-form").addEventListener("submit", function(event) {
   event.preventDefault();
