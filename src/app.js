@@ -115,6 +115,26 @@ document.getElementById("character-search").addEventListener("input", function()
   displayCharacters(filteredCharacters);
 });
 
+// FEEDBACK: validate the feedback form
+document.getElementById("feedback-form").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("feedback-name").value.trim();
+  const email = document.getElementById("feedback-email").value.trim();
+  const message = document.getElementById("feedback-message").value.trim();
+
+  const status = document.getElementById("feedback-status");
+
+  if (name === "" || email === "" || message === "") {
+    status.textContent = "Please fill in all fields.";
+    return;
+  }
+
+  status.textContent = "Thank you for your feedback, " + name + "!";
+
+  this.reset();
+});
+
 document.getElementById("character-form").addEventListener("submit", function(event) {
   event.preventDefault();
   addItem();
